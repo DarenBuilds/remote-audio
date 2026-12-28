@@ -1,0 +1,35 @@
+# 本机构建、诊断、录音、配对和签名配置
+build/
+artifacts/
+private/
+*.xcodeproj/
+project.local.yml
+.env
+.env.*
+*.xcuserstate
+xcuserdata/
+*.mobileprovision
+*.p12
+*.p8
+*.key
+*.pem
+*.wav
+*.m4a
+*.pcm
+__pycache__/
+.DS_Store
+
+# Keep local distribution and test outputs private.
+*.ipa
+*.app/
+*.zip
+*.dmg
+*.pkg
+*.xcresult/
+*.xcarchive/
+*.pfx
+*.cer
+*.provisionprofile
+*.log
+*.mobileconfig
+DerivedData/

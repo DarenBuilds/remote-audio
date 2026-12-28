@@ -1,0 +1,4 @@
+# Private, local development only. Copy to project.local.yml and edit the copy.
+# Choose a reverse-DNS namespace you control. Keep both values stable on upgrades.
+BUNDLE_PREFIX: org.example.remoteaudio
+DEVELOPMENT_TEAM: YOUR_TEAM_ID
