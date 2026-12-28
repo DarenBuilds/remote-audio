@@ -10,6 +10,8 @@ Remote Audio 是家里 Mac 上 Personal Agent 的远程语音入口。配对后�
 
 需要看屏幕或操作 Mac 时，让 UU 等远程桌面负责画面和控制，关闭它的电脑声音和麦克风转发。Remote Audio 通过私网独立传送双向音频，外出用 5G 也能通话。
 
+> **重要：使用 Remote Audio 时，请关闭 UU 等远程工具的电脑声音和麦克风转发。** 如果两条音频链路同时开启，可能产生回声或重复播放。UU 仅负责画面和操作，双向音频由 Remote Audio 独立处理。
+
 **v0.6.0（构建 17）· 源码发布。** 请从 Releases 下载源码，按[安装教程](docs/SETUP.zh-CN.md)自行构建、签名和配对。
 
 <table>
