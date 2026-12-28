@@ -10,6 +10,8 @@ Remote Audio is a voice connection to the Personal Agent on your Mac. Tap once o
 
 Use UU or another remote desktop for the screen and controls. Leave its audio and microphone forwarding off. Remote Audio works on its own over a private network, including over 5G.
 
+> **Important: turn off computer audio and microphone forwarding in UU or any other remote desktop app when using Remote Audio.** Running both audio paths at once may cause echo or duplicate playback. Use UU for the screen and controls only; let Remote Audio handle two-way audio independently.
+
 **v0.6.0 (build 17) · Source release.** Download the source from Releases, then [build, sign and pair both apps](docs/SETUP.md).
 
 <table>
